@@ -1,0 +1,6 @@
+# MOVED — the real workflow lives at .github/workflows/qa.yml
+#
+# GitHub Actions only auto-discovers workflows under .github/workflows/.
+# This template at ci/github-actions.yml was never executed. The active
+# pipeline (typecheck + Chromium suite + scheduled cross-browser/responsive
+# jobs) is now in .github/workflows/qa.yml.

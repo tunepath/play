@@ -1,0 +1,48 @@
+{
+  "name": "playwrit",
+  "version": "1.0.0",
+  "description": "EKTA HR — Playwright + TypeScript QA test suite",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "test:auth": "playwright test tests/auth",
+    "test:dashboard": "playwright test tests/dashboard",
+    "test:nav": "playwright test tests/navigation",
+    "test:employee": "playwright test tests/employee",
+    "test:attendance": "playwright test tests/attendance",
+    "test:leave": "playwright test tests/leave",
+    "test:payroll": "playwright test tests/payroll",
+    "test:security": "playwright test tests/security",
+    "test:api": "playwright test tests/api",
+    "test:cross-browser": "playwright test tests/cross-browser",
+    "test:responsive": "playwright test tests/responsive",
+    "test:destructive": "playwright test tests/destructive",
+    "test:self": "playwright test tests/employee-self",
+    "test:rbac": "playwright test tests/rbac",
+    "test:ci": "playwright test --project=setup --project=auth-flows --project=chromium",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://hrms.askeva.net/",
+    "trace": "playwright show-trace",
+    "install:browsers": "playwright install --with-deps chromium"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "qa",
+    "automation",
+    "hrms"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "dotenv": "^17.4.2",
+    "typescript": "^6.0.3"
+  }
+}

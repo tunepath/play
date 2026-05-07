@@ -1,0 +1,18 @@
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.auth/
+.env
+.env.*
+!.env.example
+
+# CI / runtime outputs
+reports/
+git-install.log
+
+# Editor / tooling local state
+.claude/
+.vscode/*
+!.vscode/settings.json
