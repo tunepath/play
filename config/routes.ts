@@ -32,12 +32,23 @@ export const Routes = {
   announcements: '/announcements',
   integrations: '/integrations',
   notifications: '/notifications',
+  candidates: '/candidates',
+  jobOpenings: '/job-openings',
 
   // Settings (expandable submenu in sidebar)
   userManagement: '/user-management',
 } as const;
 
 export type RouteKey = keyof typeof Routes;
+
+/**
+ * Tolerant matcher for the post-login landing URL. The app has been observed
+ * serving both `/admin/dashboard` and `/dashboard` depending on tenant config;
+ * tests that gate on "user is authenticated" should use this pattern instead
+ * of hard-coding either variant. `\b` keeps it strict enough to reject
+ * `/dashboardx` etc.
+ */
+export const PostLoginUrl = /\/(admin\/)?dashboard\b/;
 
 /**
  * Sidebar items split into direct navigators (have href) and expandable

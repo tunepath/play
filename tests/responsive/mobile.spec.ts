@@ -1,5 +1,5 @@
 import { test, expect } from '../../fixtures/auth.fixture';
-import { Routes } from '../../config/routes';
+import { Routes, PostLoginUrl } from '../../config/routes';
 import { attachFullPage } from '../../utils/attachments';
 
 /**
@@ -13,7 +13,7 @@ test.describe('Responsive › mobile (Pixel 7)', () => {
   }, testInfo) => {
     await adminPage.goto(Routes.adminDashboard);
     await adminPage.waitForLoadState('networkidle').catch(() => undefined);
-    await expect(adminPage).toHaveURL(/\/admin\/dashboard/);
+    await expect(adminPage).toHaveURL(PostLoginUrl);
     await attachFullPage(adminPage, testInfo, 'mobile-dashboard.png');
   });
 

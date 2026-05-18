@@ -1,0 +1,76 @@
+{
+  "jobOpeningContainers": [
+    {
+      "tag": "DIV",
+      "classes": "ant-col ant-form-item-label css-var-r0",
+      "html": "<div class=\"ant-col ant-form-item-label css-var-r0\"><label for=\"jobOpeningId\" class=\"ant-form-item-required\" title=\"Job Opening\">Job Opening</label></div>"
+    },
+    {
+      "tag": "LABEL",
+      "classes": "ant-form-item-required",
+      "html": "<label for=\"jobOpeningId\" class=\"ant-form-item-required\" title=\"Job Opening\">Job Opening</label>"
+    }
+  ],
+  "allSelectElements": [
+    {
+      "tag": "DIV",
+      "classes": "ant-upload ant-upload-select",
+      "role": null,
+      "text": "Upload Resume"
+    },
+    {
+      "tag": "DIV",
+      "classes": "ant-select ant-select-outlined ant-select-in-form-item css-var-r0 ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search",
+      "role": null,
+      "text": "Select a job opening"
+    },
+    {
+      "tag": "DIV",
+      "classes": "ant-select-content",
+      "role": null,
+      "text": "Select a job opening"
+    },
+    {
+      "tag": "DIV",
+      "classes": "ant-select-placeholder",
+      "role": null,
+      "text": "Select a job opening"
+    },
+    {
+      "tag": "INPUT",
+      "classes": "ant-select-input",
+      "role": "combobox",
+      "text": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "ant-select-suffix",
+      "role": null,
+      "text": ""
+    },
+    {
+      "tag": "DIV",
+      "classes": "ant-select ant-select-outlined ant-select-in-form-item css-var-r0 ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search",
+      "role": null,
+      "text": "🇮🇳 +91 India"
+    },
+    {
+      "tag": "DIV",
+      "classes": "ant-select-content",
+      "role": null,
+      "text": "🇮🇳 +91 India"
+    },
+    {
+      "tag": "DIV",
+      "classes": "ant-select-content-value",
+      "role": null,
+      "text": "🇮🇳 +91 India"
+    },
+    {
+      "tag": "INPUT",
+      "classes": "ant-select-input",
+      "role": "combobox",
+      "text": ""
+    }
+  ]
+}

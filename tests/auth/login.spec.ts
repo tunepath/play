@@ -1,5 +1,6 @@
 import { test, expect } from '../../fixtures/auth.fixture';
 import { env } from '../../config/env';
+import { PostLoginUrl } from '../../config/routes';
 
 test.describe('Authentication › Login — case studies', () => {
   test('TC-AUTH-LOGIN-01: login page renders all required controls', async ({ freshPage }) => {
@@ -16,15 +17,15 @@ test.describe('Authentication › Login — case studies', () => {
     await freshPage.getByPlaceholder(/email/i).fill(env.admin.username);
     await freshPage.getByPlaceholder(/password/i).fill(env.admin.password);
     await freshPage.getByRole('button', { name: /^login$/i }).click();
-    await freshPage.waitForURL(/\/admin\/dashboard/, { timeout: 30_000 });
-    await expect(freshPage).toHaveURL(/\/admin\/dashboard/);
+    await freshPage.waitForURL(PostLoginUrl, { timeout: 30_000 });
+    await expect(freshPage).toHaveURL(PostLoginUrl);
   });
 
   test('TC-AUTH-LOGIN-03: empty form submission stays on login', async ({ freshPage }) => {
     await freshPage.goto('/');
     await freshPage.getByRole('button', { name: /^login$/i }).click();
     await freshPage.waitForTimeout(1500);
-    await expect(freshPage).not.toHaveURL(/\/admin\/dashboard/);
+    await expect(freshPage).not.toHaveURL(PostLoginUrl);
   });
 
   test('TC-AUTH-LOGIN-04: missing password is rejected', async ({ freshPage }) => {
@@ -32,7 +33,7 @@ test.describe('Authentication › Login — case studies', () => {
     await freshPage.getByPlaceholder(/email/i).fill(env.admin.username);
     await freshPage.getByRole('button', { name: /^login$/i }).click();
     await freshPage.waitForTimeout(1500);
-    await expect(freshPage).not.toHaveURL(/\/admin\/dashboard/);
+    await expect(freshPage).not.toHaveURL(PostLoginUrl);
   });
 
   test('TC-AUTH-LOGIN-05: missing email is rejected', async ({ freshPage }) => {
@@ -40,7 +41,7 @@ test.describe('Authentication › Login — case studies', () => {
     await freshPage.getByPlaceholder(/password/i).fill(env.admin.password);
     await freshPage.getByRole('button', { name: /^login$/i }).click();
     await freshPage.waitForTimeout(1500);
-    await expect(freshPage).not.toHaveURL(/\/admin\/dashboard/);
+    await expect(freshPage).not.toHaveURL(PostLoginUrl);
   });
 
   test('TC-AUTH-LOGIN-06: invalid password rejected', async ({ freshPage }) => {
@@ -49,7 +50,7 @@ test.describe('Authentication › Login — case studies', () => {
     await freshPage.getByPlaceholder(/password/i).fill('wrong-password-x');
     await freshPage.getByRole('button', { name: /^login$/i }).click();
     await freshPage.waitForTimeout(2500);
-    await expect(freshPage).not.toHaveURL(/\/admin\/dashboard/);
+    await expect(freshPage).not.toHaveURL(PostLoginUrl);
   });
 
   test('TC-AUTH-LOGIN-07: unknown user rejected', async ({ freshPage }) => {
@@ -58,7 +59,7 @@ test.describe('Authentication › Login — case studies', () => {
     await freshPage.getByPlaceholder(/password/i).fill('whatever123');
     await freshPage.getByRole('button', { name: /^login$/i }).click();
     await freshPage.waitForTimeout(2500);
-    await expect(freshPage).not.toHaveURL(/\/admin\/dashboard/);
+    await expect(freshPage).not.toHaveURL(PostLoginUrl);
   });
 
   test('TC-AUTH-LOGIN-08: forgot password button is reachable', async ({ freshPage }) => {
@@ -86,7 +87,7 @@ test.describe('Authentication › Login — case studies', () => {
     await freshPage.getByPlaceholder(/email/i).fill(env.admin.username);
     await freshPage.getByPlaceholder(/password/i).fill(env.admin.password);
     await freshPage.getByRole('button', { name: /^login$/i }).click();
-    await freshPage.waitForURL(/\/admin\/dashboard/, { timeout: 15_000 });
+    await freshPage.waitForURL(PostLoginUrl, { timeout: 15_000 });
     const elapsed = Date.now() - start;
     expect.soft(elapsed, `login took ${elapsed}ms`).toBeLessThan(8_000);
   });

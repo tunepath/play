@@ -1,6 +1,6 @@
 import { Locator, Page, expect } from '@playwright/test';
 import { BasePage } from './BasePage';
-import { Routes } from '../config/routes';
+import { Routes, PostLoginUrl } from '../config/routes';
 import { SidebarComponent } from './components/SidebarComponent';
 import { HeaderComponent } from './components/HeaderComponent';
 
@@ -21,7 +21,7 @@ export class DashboardPage extends BasePage {
   }
 
   async expectLoaded(): Promise<void> {
-    await this.expectUrlMatches(/\/admin\/dashboard/);
+    await this.expectUrlMatches(PostLoginUrl);
     await expect(this.heading).toBeVisible();
   }
 

@@ -1,4 +1,5 @@
 import { test, expect } from '../../fixtures/auth.fixture';
+import { PostLoginUrl } from '../../config/routes';
 import { sqlInjectionPayloads, xssPayloads } from '../../test-data/security-payloads';
 
 /**
@@ -16,7 +17,7 @@ test.describe('Authentication › Login security', () => {
       await freshPage.getByPlaceholder(/password/i).fill(payload);
       await freshPage.getByRole('button', { name: /^login$/i }).click();
       await freshPage.waitForTimeout(2500);
-      await expect(freshPage).not.toHaveURL(/\/admin\/dashboard/);
+      await expect(freshPage).not.toHaveURL(PostLoginUrl);
     });
   }
 
@@ -37,7 +38,7 @@ test.describe('Authentication › Login security', () => {
       await freshPage.waitForTimeout(2500);
 
       expect(alertFired, 'XSS payload should not fire an alert').toBeFalsy();
-      await expect(freshPage).not.toHaveURL(/\/admin\/dashboard/);
+      await expect(freshPage).not.toHaveURL(PostLoginUrl);
     });
   }
 

@@ -51,11 +51,13 @@ export default defineConfig({
     baseURL: BASE_URL,
     actionTimeout: 20_000,
     navigationTimeout: 45_000,
-    // Capture diagnostics only when we need them — keeps CI artifacts small
-    // while still giving full triage info on failures.
-    trace: 'retain-on-failure',
-    screenshot: 'only-on-failure',
-    video: 'retain-on-failure',
+    // Full evidence on every test (pass or fail). The per-test folder under
+    // `outputDir` holds trace.zip + video.webm + end-of-test screenshot for
+    // every run — heavier on disk and CI artifact size, but a complete
+    // audit trail for QA review.
+    trace: 'on',
+    screenshot: 'on',
+    video: 'on',
     viewport: { width: 1440, height: 900 },
     ignoreHTTPSErrors: true,
   },

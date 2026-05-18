@@ -1,0 +1,628 @@
+scenario_id,module,sub_feature,priority,severity,type,automation_feasibility,rbac,suite,status
+CS-AUTH-01,Auth,Password visibility toggle,P1,S2,Security,Easy,All,Regression,Planned
+CS-AUTH-02,Auth,Enter-key submit,P1,S2,UI,Easy,All,Smoke,Planned
+CS-AUTH-03,Auth,Tab navigation,P2,S3,UI/A11Y,Easy,All,Regression,Planned
+CS-AUTH-04,Auth,Re-login clean state,P0,S1,Session,Medium,All,Regression,Planned
+CS-AUTH-05,Auth,Dashboard data-load error,P1,S2,ErrorHandling,Hard,All,Regression,Planned
+CS-AUTH-06,Auth,Deep-link returnpath,P1,S2,Session,Medium,All,Regression,Planned
+CS-AUTH-07,Auth,Server-side session invalidation,P0,S1,Security,Hard,All,Smoke,Planned
+CS-AUTH-08,Auth,CapsLock indicator,P3,S4,UI,Easy,All,Regression,Planned
+CS-AUTH-09,Auth,User menu items,P2,S3,UI,Easy,All,Regression,Planned
+CS-AUTH-10,Auth,Whitespace password,P2,S3,Negative,Easy,All,Regression,Planned
+CS-AUTH-11,Auth,Email trim/reject,P2,S3,Boundary,Easy,All,Regression,Planned
+CS-AUTH-12,Auth,Single-session policy,P1,S2,Session,Hard,All,Regression,Planned
+CS-AUTH-13,Auth,Force-revoke active session,P1,S2,Security,Hard,All,Regression,Planned
+CS-AUTH-14,Auth,Token refresh / TTL,P1,S2,Session,Hard,All,Regression,Planned
+CS-AUTH-15,Auth,Browser back after logout,P0,S1,Security,Easy,All,Regression,Planned
+CS-AUTH-16,Auth,Login audit trail,P2,S3,Security,Manual,Admin,Regression,Planned
+CS-DSH-01,Dashboard,Render in 6s,P0,S1,Performance,Easy,A H M e,Smoke,Planned
+CS-DSH-02,Dashboard,Data-error retry,P1,S2,ErrorHandling,Hard,All,Regression,Planned
+CS-DSH-03,Dashboard,Sidebar pin persists,P2,S3,UI/State,Easy,All,Regression,Planned
+CS-DSH-04,Dashboard,Sidebar unpin,P2,S3,UI,Easy,All,Regression,Planned
+CS-DSH-05,Dashboard,Quick-add menu,P1,S2,Functional,Easy,A H,Smoke,Planned
+CS-DSH-06,Dashboard,Punch approve bulk,P0,S1,Workflow,Medium,A H M,Regression,Planned
+CS-DSH-07,Dashboard,Approve idempotency,P1,S2,DataIntegrity,Medium,A H M,Regression,Planned
+CS-DSH-08,Dashboard,Funnel filter cycles,P1,S2,Functional,Medium,A H R,Regression,Planned
+CS-DSH-09,Dashboard,Funnel sector drill-down,P1,S2,Workflow,Medium,A H R,Regression,Planned
+CS-DSH-10,Dashboard,Dept staff filter,P2,S3,Functional,Easy,A H M,Regression,Planned
+CS-DSH-11,Dashboard,Tab scroll preservation,P3,S4,UI,Easy,All,Regression,Planned
+CS-DSH-12,Dashboard,Leave approve w/ reason,P0,S1,Workflow,Medium,A H M,Regression,Planned
+CS-DSH-13,Dashboard,Leave approve no reason,P1,S2,Workflow,Medium,A H M,Regression,Planned
+CS-DSH-14,Dashboard,Leave calendar search,P2,S3,Search,Easy,A H M,Regression,Planned
+CS-DSH-15,Dashboard,Leave balance Excel,P1,S2,FileExport,Medium,A H,Regression,Planned
+CS-DSH-16,Dashboard,Loan tabs,P1,S2,UI,Easy,A H,Regression,Planned
+CS-DSH-17,Dashboard,Payslip request detail,P2,S3,UI,Easy,A H,Regression,Planned
+CS-DSH-18,Dashboard,Birthday countdown,P2,S3,DataIntegrity,Easy,All,Regression,Planned
+CS-DSH-19,Dashboard,Approve confirm cancel,P1,S2,Negative,Easy,A H M,Regression,Planned
+CS-DSH-20,Dashboard,Staff RBAC widgets,P0,S1,Permission,Medium,E,Smoke,Planned
+CS-DSH-21,Dashboard,Banner click no-op,P3,S4,UI,Easy,All,Regression,Planned
+CS-DSH-22,Dashboard,Mark all read,P2,S3,Functional,Easy,All,Regression,Planned
+CS-DSH-23,Dashboard,Page-size selector,P2,S3,Pagination,Easy,All,Regression,Planned
+CS-DSH-24,Dashboard,Today date filter,P2,S3,Filter,Easy,All,Regression,Planned
+CS-REC-JOB-01,Recruitment,Add Job wizard opens,P0,S1,UI,Easy,A H R,Smoke,Planned
+CS-REC-JOB-02,Recruitment,Save full valid payload,P0,S1,CRUD,Medium,A H R,Destructive,Planned
+CS-REC-JOB-03,Recruitment,DRAFT visibility,P1,S2,Workflow,Medium,A H R,Regression,Planned
+CS-REC-JOB-04,Recruitment,INACTIVE blocks apply,P1,S2,Permission,Hard,A H R,Regression,Planned
+CS-REC-JOB-05,Recruitment,Required field validation,P0,S1,Validation,Easy,A H R,Regression,Planned
+CS-REC-JOB-06,Recruitment,Min>Max exp blocked,P1,S2,Validation,Easy,A H R,Regression,Planned
+CS-REC-JOB-07,Recruitment,Min>Max salary blocked,P1,S2,Validation,Easy,A H R,Regression,Planned
+CS-REC-JOB-08,Recruitment,Negative spinbuttons,P2,S3,Boundary,Easy,A H R,Regression,Planned
+CS-REC-JOB-09,Recruitment,Boundary salary cap,P3,S4,Boundary,Easy,A H R,Regression,Planned
+CS-REC-JOB-10,Recruitment,JD XSS,P2,S3,Security,Easy,A H R,Regression,Planned
+CS-REC-JOB-11,Recruitment,Skills multi-chip,P2,S3,UI,Easy,A H R,Regression,Planned
+CS-REC-JOB-12,Recruitment,Cancel discards,P1,S2,Negative,Easy,A H R,Regression,Planned
+CS-REC-JOB-13,Recruitment,Search by title,P1,S2,Search,Easy,A H R,Regression,Planned
+CS-REC-JOB-14,Recruitment,Clear search,P2,S3,Search,Easy,A H R,Regression,Planned
+CS-REC-JOB-15,Recruitment,Dept filter,P1,S2,Filter,Easy,A H R,Regression,Planned
+CS-REC-JOB-16,Recruitment,Advanced filter,P1,S2,Filter,Easy,A H R,Regression,Planned
+CS-REC-JOB-17,Recruitment,Filter clear,P2,S3,Filter,Easy,A H R,Regression,Planned
+CS-REC-JOB-18,Recruitment,View job applications tab,P1,S2,Functional,Medium,A H R i,Regression,Planned
+CS-REC-JOB-19,Recruitment,Manager no Add Job,P0,S1,Permission,Medium,M(no),Smoke,Planned
+CS-REC-JOB-20,Recruitment,Duplicate title scope,P2,S3,DataIntegrity,Medium,A H R,Regression,Planned
+CS-REC-CAND-01,Recruitment,Add candidate happy,P0,S1,CRUD,Medium,A H R,Destructive,Planned
+CS-REC-CAND-02,Recruitment,Email duplicate,P0,S1,Validation,Medium,A H R,Regression,Planned
+CS-REC-CAND-03,Recruitment,Mobile digits-only,P1,S2,Validation,Easy,A H R,Regression,Planned
+CS-REC-CAND-04,Recruitment,Alt mobile optional,P2,S3,Validation,Easy,A H R,Regression,Planned
+CS-REC-CAND-05,Recruitment,Percentage range,P2,S3,Boundary,Easy,A H R,Regression,Planned
+CS-REC-CAND-06,Recruitment,Notes persist,P2,S3,Functional,Easy,A H R i,Regression,Planned
+CS-REC-CAND-07,Recruitment,Search partial,P1,S2,Search,Easy,All view,Regression,Planned
+CS-REC-CAND-08,Recruitment,Search clear,P2,S3,Search,Easy,All view,Regression,Planned
+CS-REC-CAND-09,Recruitment,Export Excel,P1,S2,FileExport,Medium,A H R,Regression,Planned
+CS-REC-CAND-10,Recruitment,Import sample dl,P1,S2,FileExport,Medium,A H,Regression,Planned
+CS-REC-CAND-11,Recruitment,Import valid,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-REC-CAND-12,Recruitment,Import malformed,P1,S2,ErrorHandling,Medium,A H,Regression,Planned
+CS-REC-CAND-13,Recruitment,Detail tabs,P1,S2,UI,Easy,A H R i,Smoke,Planned
+CS-REC-CAND-14,Recruitment,Resume download,P2,S3,FileExport,Medium,A H R i,Regression,Planned
+CS-REC-CAND-15,Recruitment,Mark accepted,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-REC-CAND-16,Recruitment,Move to onboarding,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-REC-CAND-17,Recruitment,XSS in name,P0,S1,Security,Easy,A H R,Regression,Planned
+CS-REC-CAND-18,Recruitment,Recruiter vs Interviewer RBAC,P0,S1,Permission,Medium,R I,Smoke,Planned
+CS-REC-INT-01,Recruitment,Template list,P1,S2,UI,Easy,A H R,Smoke,Planned
+CS-REC-INT-02,Recruitment,Create template multi-round,P0,S1,CRUD,Medium,A H R,Destructive,Planned
+CS-REC-INT-03,Recruitment,Edit add round reorder,P1,S2,CRUD,Medium,A H R,Regression,Planned
+CS-REC-INT-04,Recruitment,Delete blocked in use,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-REC-INT-05,Recruitment,Fill answer + score,P0,S1,Workflow,Medium,A H I,Regression,Planned
+CS-REC-INT-06,Recruitment,Score max 5,P1,S2,Validation,Easy,A H I,Regression,Planned
+CS-REC-INT-07,Recruitment,Negative score,P2,S3,Validation,Easy,A H I,Regression,Planned
+CS-REC-INT-08,Recruitment,Per-round notes,P2,S3,DataIntegrity,Easy,A H I,Regression,Planned
+CS-REC-INT-09,Recruitment,Overall feedback,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-REC-INT-10,Recruitment,Round badges,P1,S2,UI,Easy,A H R I,Regression,Planned
+CS-REC-INT-11,Recruitment,Sequential rounds,P1,S2,Workflow,Medium,A H I,Regression,Planned
+CS-REC-INT-12,Recruitment,Interviewer scope,P0,S1,Permission,Medium,I,Smoke,Planned
+CS-REC-INT-13,Recruitment,Aggregate score,P1,S2,DataIntegrity,Medium,A H I,Regression,Planned
+CS-REC-INT-14,Recruitment,Round ID opacity,P2,S3,Security,Easy,A H I,Regression,Planned
+CS-ONB-OFR-01,Onboarding,Create with candidateId,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-ONB-OFR-02,Onboarding,Basic Salary validation,P0,S1,Validation,Easy,A H,Regression,Planned
+CS-ONB-OFR-03,Onboarding,Auto-fill from template,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-ONB-OFR-04,Onboarding,Preview renders,P1,S2,UI,Easy,A H,Smoke,Planned
+CS-ONB-OFR-05,Onboarding,Send sets status,P0,S1,Workflow,Hard,A H,Destructive,Planned
+CS-ONB-OFR-06,Onboarding,Email delivered,P0,S1,API,Manual,A H,Destructive,Planned
+CS-ONB-OFR-07,Onboarding,Resend prevention,P1,S2,Workflow,Medium,A H,Regression,Planned
+CS-ONB-OFR-08,Onboarding,Edit before send,P1,S2,CRUD,Medium,A H,Regression,Planned
+CS-ONB-OFR-09,Onboarding,Edit after send blocked,P1,S2,Negative,Medium,A H,Regression,Planned
+CS-ONB-OFR-10,Onboarding,Mark accepted,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-ONB-OFR-11,Onboarding,Move to onboarding,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-ONB-OFR-12,Onboarding,Reject offer,P2,S3,Workflow,Hard,A H,Regression,Planned
+CS-ONB-OFR-13,Onboarding,Recruiter no Send,P0,S1,Permission,Medium,R(no),Smoke,Planned
+CS-ONB-OFR-14,Onboarding,XSS in remarks,P0,S1,Security,Easy,A H,Regression,Planned
+CS-ONB-OFR-15,Onboarding,PDF parity with preview,P1,S2,DataIntegrity,Manual,A H,Regression,Planned
+CS-ONB-DOC-01,Onboarding,Doc list renders,P1,S2,UI,Easy,A H,Smoke,Planned
+CS-ONB-DOC-02,Onboarding,Dialog doc list,P0,S1,UI,Easy,A H,Smoke,Planned
+CS-ONB-DOC-03,Onboarding,Upload each slot,P0,S1,FileUpload,Medium,A H E(self),Destructive,Planned
+CS-ONB-DOC-04,Onboarding,Non-PDF reject,P1,S2,FileUpload,Medium,A H,Regression,Planned
+CS-ONB-DOC-05,Onboarding,Large file cap,P1,S2,Boundary,Medium,A H,Regression,Planned
+CS-ONB-DOC-06,Onboarding,Re-upload replaces,P2,S3,DataIntegrity,Medium,A H,Regression,Planned
+CS-ONB-DOC-07,Onboarding,Approve blocks if missing,P0,S1,Validation,Medium,A H,Regression,Planned
+CS-ONB-DOC-08,Onboarding,Approve advances workflow,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-ONB-DOC-09,Onboarding,Reject docs flow,P1,S2,Workflow,Hard,A H,Regression,Planned
+CS-ONB-DOC-10,Onboarding,Candidate self upload,P0,S1,Permission,Hard,E(own),Regression,Planned
+CS-ONB-DOC-11,Onboarding,Audit log on approve,P2,S3,DataIntegrity,Manual,A H,Regression,Planned
+CS-ONB-BGV-01,Onboarding,BGV list,P1,S2,UI,Easy,A H,Smoke,Planned
+CS-ONB-BGV-02,Onboarding,5 tabs render,P0,S1,UI,Easy,A H,Smoke,Planned
+CS-ONB-BGV-03,Onboarding,Contact verify+remarks,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-ONB-BGV-04,Onboarding,Contact reject,P1,S2,Workflow,Medium,A H,Regression,Planned
+CS-ONB-BGV-05,Onboarding,Address verify,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-ONB-BGV-06,Onboarding,Doc verify tab,P1,S2,Workflow,Medium,A H,Regression,Planned
+CS-ONB-BGV-07,Onboarding,Log upload + add,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-ONB-BGV-08,Onboarding,Log attachment popup,P1,S2,FileExport,Hard,A H,Regression,Planned
+CS-ONB-BGV-09,Onboarding,Log immutable,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-ONB-BGV-10,Onboarding,Convert blocked partial,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-ONB-BGV-11,Onboarding,Convert confirm dialog,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-ONB-BGV-12,Onboarding,Convert creates staff,P0,S1,Workflow,Medium,A H,Destructive,Planned
+CS-ONB-BGV-13,Onboarding,Convert duplicate blocked,P0,S1,DataIntegrity,Medium,A H,Regression,Planned
+CS-ONB-BGV-14,Onboarding,Manager view-only BGV,P0,S1,Permission,Medium,M(view),Smoke,Planned
+CS-ONB-BGV-15,Onboarding,XSS in remarks,P0,S1,Security,Easy,A H,Regression,Planned
+CS-ONB-BGV-16,Onboarding,Hold status,P2,S3,Workflow,Hard,A H,Regression,Planned
+CS-ONB-BGV-17,Onboarding,Back preserves state,P2,S3,State,Easy,A H,Regression,Planned
+CS-STF-01,Staff,Wizard opens,P0,S1,UI,Easy,A H,Smoke,Planned
+CS-STF-02,Staff,Required fields,P0,S1,Validation,Easy,A H,Regression,Planned
+CS-STF-03,Staff,Email format,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-STF-04,Staff,Email duplicate,P0,S1,DataIntegrity,Medium,A H,Regression,Planned
+CS-STF-05,Staff,Password complexity,P0,S1,Security,Easy,A H,Regression,Planned
+CS-STF-06,Staff,Confirm pwd match,P0,S1,Validation,Easy,A H,Regression,Planned
+CS-STF-07,Staff,Mobile validation,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-STF-08,Staff,Alt mobile,P2,S3,Validation,Easy,A H,Regression,Planned
+CS-STF-09,Staff,Dept required,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-STF-10,Staff,Branch list,P1,S2,UI,Easy,A H,Regression,Planned
+CS-STF-11,Staff,DOB year picker,P2,S3,UI,Easy,A H,Regression,Planned
+CS-STF-12,Staff,DOB future blocked,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-STF-13,Staff,Min age,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-STF-14,Staff,Joining date,P2,S3,Validation,Medium,A H,Regression,Planned
+CS-STF-15,Staff,Shift selector,P1,S2,UI,Easy,A H,Regression,Planned
+CS-STF-16,Staff,Salary template selector,P1,S2,UI,Easy,A H,Regression,Planned
+CS-STF-17,Staff,Holiday/Leave templates,P2,S3,Validation,Easy,A H,Regression,Planned
+CS-STF-18,Staff,Reporting manager,P1,S2,Validation,Medium,A H,Regression,Planned
+CS-STF-19,Staff,PAN format,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-STF-20,Staff,UAN 12 digits,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-STF-21,Staff,Aadhar 12,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-STF-22,Staff,IFSC format,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-STF-23,Staff,Account number,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-STF-24,Staff,Account holder,P2,S3,Validation,Easy,A H,Regression,Planned
+CS-STF-25,Staff,Blood group enum,P2,S3,UI,Easy,A H,Regression,Planned
+CS-STF-26,Staff,Gender enum,P2,S3,UI,Easy,A H,Regression,Planned
+CS-STF-27,Staff,Marital status enum,P2,S3,UI,Easy,A H,Regression,Planned
+CS-STF-28,Staff,Employee code switch,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-STF-29,Staff,Code conflict,P0,S1,DataIntegrity,Medium,A H,Regression,Planned
+CS-STF-30,Staff,Address persists,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-STF-31,Staff,Photo upload,P2,S3,FileUpload,Medium,A H,Regression,Planned
+CS-STF-32,Staff,Create submits,P0,S1,Workflow,Medium,A H,Destructive,Planned
+CS-STF-33,Staff,Debounce double-click,P0,S1,DataIntegrity,Medium,A H,Regression,Planned
+CS-STF-34,Staff,Sections collapsible,P3,S4,UI,Easy,A H,Regression,Planned
+CS-STF-35,Staff,XSS in name,P0,S1,Security,Easy,A H,Regression,Planned
+CS-STF-36,Staff,Cancel discards,P1,S2,Negative,Easy,A H,Regression,Planned
+CS-STF-LST-01,Staff,List + pagination,P0,S1,UI,Easy,A H m(view),Smoke,Planned
+CS-STF-LST-02,Staff,Search name,P1,S2,Search,Easy,A H,Regression,Planned
+CS-STF-LST-03,Staff,Search ID,P1,S2,Search,Easy,A H,Regression,Planned
+CS-STF-LST-04,Staff,Search email,P1,S2,Search,Easy,A H,Regression,Planned
+CS-STF-LST-05,Staff,Branch filter combined,P1,S2,Filter,Easy,A H,Regression,Planned
+CS-STF-LST-06,Staff,Status filter,P1,S2,Filter,Easy,A H,Regression,Planned
+CS-STF-LST-07,Staff,Row switch deact,P0,S1,Workflow,Medium,A H,Destructive,Planned
+CS-STF-LST-08,Staff,Pagination size,P2,S3,Pagination,Easy,A H,Regression,Planned
+CS-STF-LST-09,Staff,Export Excel,P1,S2,FileExport,Medium,A H,Regression,Planned
+CS-STF-LST-10,Staff,Import sample,P1,S2,FileExport,Medium,A H,Regression,Planned
+CS-STF-LST-11,Staff,Import valid,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-STF-LST-12,Staff,Import dup,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-STF-LST-13,Staff,Import size cap,P2,S3,Boundary,Medium,A H,Regression,Planned
+CS-STF-DET-01,Staff,Detail tabs,P1,S2,UI,Easy,A H m e(self),Smoke,Planned
+CS-STF-DET-02,Staff,Profile data,P1,S2,DataIntegrity,Easy,A H,Regression,Planned
+CS-STF-DET-03,Staff,Profile edit,P1,S2,CRUD,Medium,A H,Regression,Planned
+CS-STF-DET-04,Staff,Attendance tab,P0,S1,UI,Easy,A H m e(self),Regression,Planned
+CS-STF-DET-05,Staff,Salary structure edit,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-STF-DET-06,Staff,Staff RBAC structure,P0,S1,Permission,Medium,E(view),Smoke,Planned
+CS-STF-DET-07,Staff,Goals tab,P1,S2,Functional,Easy,A H M E(self),Regression,Planned
+CS-ATT-01,Attendance,Open tab,P0,S1,UI,Easy,A H M e(self),Smoke,Planned
+CS-ATT-02,Attendance,Modal opens,P0,S1,UI,Easy,A H M,Smoke,Planned
+CS-ATT-03,Attendance,Valid save,P0,S1,Functional,Medium,A H M,Regression,Planned
+CS-ATT-04,Attendance,Time bounds,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-ATT-05,Attendance,Out<In,P1,S2,Validation,Medium,A H M,Regression,Planned
+CS-ATT-06,Attendance,Both times required,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-ATT-07,Attendance,P->A toggle,P0,S1,Workflow,Medium,A H M,Regression,Planned
+CS-ATT-08,Attendance,A->P toggle,P1,S2,Workflow,Medium,A H M,Regression,Planned
+CS-ATT-09,Attendance,Edit historical,P0,S1,DataIntegrity,Medium,A H M,Regression,Planned
+CS-ATT-10,Attendance,Future blocked,P1,S2,Negative,Easy,A H M,Regression,Planned
+CS-ATT-11,Attendance,Cancel close,P1,S2,Negative,Easy,A H M,Regression,Planned
+CS-ATT-12,Attendance,Half-day,P2,S3,Workflow,Medium,A H M,Regression,Planned
+CS-ATT-13,Attendance,WO day,P1,S2,Workflow,Medium,A H M,Regression,Planned
+CS-ATT-14,Attendance,Holiday day,P1,S2,Workflow,Medium,A H M,Regression,Planned
+CS-ATT-15,Attendance,Save toast,P2,S3,UX,Easy,A H M,Regression,Planned
+CS-ATT-16,Attendance,Staff view-only,P0,S1,Permission,Medium,E(view),Smoke,Planned
+CS-ATT-17,Attendance,Manager team scope,P0,S1,Permission,Medium,M(team),Smoke,Planned
+CS-ATT-TPL-01,Attendance,Template Geo on,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-ATT-TPL-02,Attendance,Selfie on,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-ATT-TPL-03,Attendance,Allow attendance on WO,P1,S2,CRUD,Medium,A H,Regression,Planned
+CS-ATT-TPL-04,Attendance,Template re-assignment,P0,S1,Workflow,Hard,A H,Regression,Planned
+CS-ATT-TPL-05,Attendance,Template delete blocked,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-ATT-GEO-01,Attendance,Geofence save,P0,S1,Workflow,Hard,A H,Destructive,Planned
+CS-ATT-GEO-02,Attendance,Radius adjust,P0,S1,Functional,Medium,A H,Regression,Planned
+CS-ATT-GEO-03,Attendance,Disabled toggle,P0,S1,Workflow,Hard,A H,Regression,Planned
+CS-ATT-GEO-04,Attendance,Outside radius blocked,P0,S1,Permission,Manual,A H,Regression,Planned
+CS-ATT-GEO-05,Attendance,Invalid search,P3,S4,UI,Easy,A H,Regression,Planned
+CS-ATT-SHF-01,Attendance,Create shift,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-ATT-SHF-02,Attendance,Grace within,P0,S1,Functional,Hard,A H,Regression,Planned
+CS-ATT-SHF-03,Attendance,Grace exceeded,P0,S1,Functional,Hard,A H,Regression,Planned
+CS-ATT-SHF-04,Attendance,OT buffer formula,P0,S1,DataIntegrity,Hard,A H,Regression,Planned
+CS-ATT-SHF-05,Attendance,Break minutes,P1,S2,Functional,Hard,A H,Regression,Planned
+CS-ATT-SHF-06,Attendance,Overnight shift,P1,S2,Functional,Medium,A H,Regression,Planned
+CS-ATT-SHF-07,Attendance,HD threshold,P2,S3,Boundary,Easy,A H,Regression,Planned
+CS-ATT-HOL-01,Attendance,Holiday create,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-ATT-HOL-02,Attendance,Past holiday allowed,P2,S3,Validation,Medium,A H,Regression,Planned
+CS-ATT-HOL-03,Attendance,Duplicate date,P2,S3,DataIntegrity,Medium,A H,Regression,Planned
+CS-ATT-HOL-04,Attendance,Assign to branch,P1,S2,Workflow,Hard,A H,Regression,Planned
+CS-ATT-LV-01,Attendance,Leave type 0 day,P0,S1,Validation,Medium,A H,Destructive,Planned
+CS-ATT-LV-02,Attendance,Negative days,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-ATT-LV-03,Attendance,Decimal days,P2,S3,Validation,Easy,A H,Regression,Planned
+CS-ATT-LV-04,Attendance,Carry forward,P2,S3,Functional,Medium,A H,Regression,Planned
+CS-ATT-LV-05,Attendance,Type name unique,P2,S3,DataIntegrity,Medium,A H,Regression,Planned
+CS-ATT-LV-06,Attendance,Delete in use,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-ATT-WOFF-01,Attendance,WO pattern Odd/Even Sat,P1,S2,CRUD,Medium,A H,Destructive,Planned
+CS-ATT-WOFF-02,Attendance,WO pattern enum,P2,S3,UI,Easy,A H,Regression,Planned
+CS-ATT-WOFF-03,Attendance,Custom pattern,P2,S3,Functional,Medium,A H,Regression,Planned
+CS-ATT-AUT-01,Attendance,Auto HD switch,P0,S1,Functional,Easy,A H,Regression,Planned
+CS-ATT-AUT-02,Attendance,Auto HD rule fires,P0,S1,Workflow,Manual,A H,Regression,Planned
+CS-ATT-AUT-03,Attendance,HD hours threshold,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-ATT-AUT-04,Attendance,Auto Absent,P0,S1,Workflow,Manual,A H,Regression,Planned
+CS-ATT-AUT-05,Attendance,Fine threshold,P0,S1,Validation,Medium,A H,Regression,Planned
+CS-PAY-COMP-01,Payroll,Earnings list,P0,S1,UI,Easy,A H,Smoke,Planned
+CS-PAY-COMP-02,Payroll,Add earning,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-PAY-COMP-03,Payroll,Deductions CRUD,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-PAY-COMP-04,Payroll,Delete in use blocked,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-PAY-COMP-05,Payroll,Code unique,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-PAY-COMP-06,Payroll,Formula type,P1,S2,Validation,Medium,A H,Regression,Planned
+CS-PAY-LOG-01,Payroll,Add calendar days,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-PAY-LOG-02,Payroll,Add exclude WO,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-PAY-LOG-03,Payroll,Add fixed days N,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-PAY-LOG-04,Payroll,Fixed N 0 reject,P0,S1,Validation,Easy,A H,Regression,Planned
+CS-PAY-LOG-05,Payroll,Fixed N max 31,P1,S2,Boundary,Easy,A H,Regression,Planned
+CS-PAY-LOG-06,Payroll,Rule name unique,P2,S3,Validation,Medium,A H,Regression,Planned
+CS-PAY-LOG-07,Payroll,Delete in use,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-PAY-LOG-CALC-01,Payroll,Calendar oracle,P0,S1,DataIntegrity,Medium,A H,Oracle,Planned
+CS-PAY-LOG-CALC-02,Payroll,Exclude WO oracle,P0,S1,DataIntegrity,Medium,A H,Oracle,Planned
+CS-PAY-LOG-CALC-03,Payroll,Fixed days oracle,P0,S1,DataIntegrity,Medium,A H,Oracle,Planned
+CS-PAY-LOG-CALC-04,Payroll,Cross-rule difference,P0,S1,DataIntegrity,Medium,A H,Oracle,Planned
+CS-PAY-LOG-CALC-05,Payroll,Mid-month joiner,P0,S1,DataIntegrity,Hard,A H,Oracle,Planned
+CS-PAY-LOG-CALC-06,Payroll,Mid-month leaver,P0,S1,DataIntegrity,Hard,A H,Oracle,Planned
+CS-PAY-LOG-CALC-07,Payroll,Fine sequencing,P1,S2,DataIntegrity,Hard,A H,Oracle,Planned
+CS-PAY-LOG-CALC-08,Payroll,Reimbursement add,P0,S1,DataIntegrity,Medium,A H,Oracle,Planned
+CS-PAY-TPL-01,Payroll,Create template,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-PAY-TPL-02,Payroll,No earnings reject,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-PAY-TPL-03,Payroll,No rule reject,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-PAY-TPL-04,Payroll,Edit propagation,P0,S1,Workflow,Hard,A H,Regression,Planned
+CS-PAY-TPL-05,Payroll,Delete in use,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-PAY-TPL-06,Payroll,Dup names,P2,S3,DataIntegrity,Medium,A H,Regression,Planned
+CS-PAY-STR-01,Payroll,Structure tab,P0,S1,UI,Easy,A H,Smoke,Planned
+CS-PAY-STR-02,Payroll,Edit structure,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-PAY-STR-03,Payroll,Basic required,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-PAY-STR-04,Payroll,Basic negative,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-PAY-STR-05,Payroll,Recompute timing,P0,S1,DataIntegrity,Hard,A H,Regression,Planned
+CS-PAY-STR-06,Payroll,Audit log,P0,S1,Security,Manual,A H,Regression,Planned
+CS-PAY-STR-07,Payroll,Staff can't edit,P0,S1,Permission,Medium,E(no),Smoke,Planned
+CS-PAY-GEN-01,Payroll,Open Generate,P1,S2,UI,Easy,A H,Smoke,Planned
+CS-PAY-GEN-02,Payroll,Generate single,P0,S1,Workflow,Medium,A H,Destructive,Planned
+CS-PAY-GEN-03,Payroll,No re-gen,P0,S1,DataIntegrity,Medium,A H,Regression,Planned
+CS-PAY-GEN-04,Payroll,Generate All,P0,S1,Workflow,Medium,A H,Destructive,Planned
+CS-PAY-GEN-05,Payroll,UX consistency,P3,S4,UI,Easy,A H,Regression,Planned
+CS-PAY-GEN-06,Payroll,Download PDF,P0,S1,FileExport,Medium,A H,Regression,Planned
+CS-PAY-GEN-07,Payroll,Popup slip,P1,S2,UI,Hard,A H,Regression,Planned
+CS-PAY-GEN-08,Payroll,Manager can't gen,P0,S1,Permission,Medium,M(no),Smoke,Planned
+CS-PAY-GEN-09,Payroll,Auto-email,P1,S2,API,Manual,A H,Regression,Planned
+CS-PAY-SUB-01,Payroll,Processing rules,P1,S2,UI,Easy,A H,Smoke,Planned
+CS-PAY-SUB-02,Payroll,Attendance-based calc,P0,S1,Functional,Medium,A H,Regression,Planned
+CS-PAY-SUB-03,Payroll,Auto deductions,P1,S2,Functional,Medium,A H,Regression,Planned
+CS-PAY-SUB-04,Payroll,Fine calc,P0,S1,Validation,Medium,A H,Regression,Planned
+CS-PAY-SUB-05,Payroll,Expense claim,P2,S3,Functional,Medium,A H,Regression,Planned
+CS-PAY-RMB-01,Payroll,Reimb save,P1,S2,Functional,Medium,A H,Regression,Planned
+CS-PAY-RMB-02,Payroll,Negative reimb,P2,S3,Validation,Easy,A H,Regression,Planned
+CS-PAY-RMB-03,Payroll,Per-staff switch,P1,S2,Functional,Hard,A H,Regression,Planned
+CS-PAY-RMB-04,Payroll,Reimb semantics,P0,S1,Blocker,Manual,A H,Regression,Blocker
+CS-PAY-LST-01,Payroll,Pagination,P2,S3,Pagination,Easy,A H,Regression,Planned
+CS-PAY-LST-02,Payroll,Status filter,P1,S2,Filter,Easy,A H,Regression,Planned
+CS-PAY-LST-03,Payroll,Sort,P2,S3,Filter,Easy,A H,Regression,Planned
+CS-PAY-LST-04,Payroll,Search,P1,S2,Search,Easy,A H,Regression,Planned
+CS-PAY-LST-05,Payroll,Bulk approve,P1,S2,Workflow,Medium,A H,Regression,Planned
+CS-CST-01,Customers,List,P1,S2,UI,Easy,A H M,Smoke,Planned
+CS-CST-02,Customers,Modal opens,P0,S1,UI,Easy,A H M,Smoke,Planned
+CS-CST-03,Customers,Mobile validation,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-CST-04,Customers,Email validation,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-CST-05,Customers,Pincode,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-CST-06,Customers,Address textarea,P2,S3,DataIntegrity,Easy,A H M,Regression,Planned
+CS-CST-07,Customers,Assignees star field,P1,S2,Workflow,Medium,A H M,Regression,Planned
+CS-CST-08,Customers,No assignees allowed,P1,S2,Validation,Medium,A H M,Regression,Planned
+CS-CST-09,Customers,Save creates,P0,S1,CRUD,Medium,A H M,Destructive,Planned
+CS-CST-10,Customers,Email unique,P1,S2,Validation,Medium,A H M,Regression,Planned
+CS-CST-11,Customers,Import sample,P1,S2,FileExport,Medium,A H,Regression,Planned
+CS-CST-12,Customers,Import valid,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-CST-13,Customers,Edit customer,P1,S2,CRUD,Medium,A H M,Regression,Planned
+CS-CST-14,Customers,Delete with tasks,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-CST-15,Customers,XSS name,P0,S1,Security,Easy,A H M,Regression,Planned
+CS-CST-16,Customers,Mobile dup,P2,S3,Validation,Medium,A H M,Regression,Planned
+CS-TSK-01,Tasks,Assign tab,P0,S1,UI,Easy,A H M,Smoke,Planned
+CS-TSK-02,Tasks,Customer req,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-TSK-03,Tasks,Staff req,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-TSK-04,Tasks,Title req,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-TSK-05,Tasks,Date range,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-TSK-06,Tasks,Past dates,P2,S3,Validation,Medium,A H M,Regression,Planned
+CS-TSK-07,Tasks,Demo field,P0,S1,Validation,Medium,A H M,Blocker,Blocker
+CS-TSK-08,Tasks,Assign submit,P0,S1,CRUD,Medium,A H M,Destructive,Planned
+CS-TSK-09,Tasks,Popup deep-link,P1,S2,UI,Hard,A H M,Regression,Planned
+CS-TSK-10,Tasks,Detail sections,P1,S2,UI,Medium,A H M,Regression,Planned
+CS-TSK-11,Tasks,Staff own list,P0,S1,Permission,Medium,E(own),Smoke,Planned
+CS-TSK-12,Tasks,Mark complete,P0,S1,Workflow,Medium,E,Regression,Planned
+CS-TSK-13,Tasks,Approve completion,P0,S1,Workflow,Medium,A H M,Regression,Planned
+CS-TSK-14,Tasks,Reject completion,P1,S2,Workflow,Hard,A H M,Regression,Planned
+CS-TSK-15,Tasks,Multi-staff,P2,S3,Workflow,Medium,A H M,Regression,Planned
+CS-TSK-16,Tasks,Overdue highlight,P2,S3,UI,Easy,A H M,Regression,Planned
+CS-TSK-17,Tasks,List filters,P1,S2,Filter,Easy,A H M,Regression,Planned
+CS-TSK-18,Tasks,XSS title,P0,S1,Security,Easy,A H M,Regression,Planned
+CS-TSK-19,Tasks,Assign notification,P0,S1,Notification,Medium,A H M,Regression,Planned
+CS-CHT-01,Interaction,Open conv,P0,S1,UI,Easy,All,Smoke,Planned
+CS-CHT-02,Interaction,Send plain,P0,S1,Functional,Medium,All,Regression,Planned
+CS-CHT-03,Interaction,Send button,P1,S2,UI,Easy,All,Regression,Planned
+CS-CHT-04,Interaction,Empty blocked,P1,S2,Negative,Easy,All,Regression,Planned
+CS-CHT-05,Interaction,Long msg,P2,S3,Boundary,Easy,All,Regression,Planned
+CS-CHT-06,Interaction,Shift+Enter,P3,S4,UI,Easy,All,Regression,Planned
+CS-CHT-07,Interaction,Attach PDF,P0,S1,FileUpload,Medium,All,Regression,Planned
+CS-CHT-08,Interaction,Attach image,P1,S2,FileUpload,Medium,All,Regression,Planned
+CS-CHT-09,Interaction,Attach audio,P1,S2,FileUpload,Hard,All,Regression,Planned
+CS-CHT-10,Interaction,Voice record,P0,S1,FileUpload,Hard,All,Regression,Planned
+CS-CHT-11,Interaction,Voice cancel,P1,S2,UI,Hard,All,Regression,Planned
+CS-CHT-12,Interaction,Emoji picker,P2,S3,UI,Easy,All,Regression,Planned
+CS-CHT-13,Interaction,Emoji search,P3,S4,UI,Easy,All,Regression,Planned
+CS-CHT-14,Interaction,File size cap,P1,S2,Boundary,Medium,All,Regression,Planned
+CS-CHT-15,Interaction,Blocked file types,P0,S1,Security,Medium,All,Regression,Planned
+CS-CHT-16,Interaction,XSS in msg,P0,S1,Security,Easy,All,Regression,Planned
+CS-CHT-17,Interaction,Timestamp,P3,S4,UI,Easy,All,Regression,Planned
+CS-CHT-18,Interaction,Read receipts,P2,S3,Functional,Hard,All,Regression,Planned
+CS-CHT-19,Interaction,Unread filter,P2,S3,Filter,Easy,All,Regression,Planned
+CS-BRD-01,Interaction,Create channel,P0,S1,CRUD,Medium,All,Destructive,Planned
+CS-BRD-02,Interaction,Name max,P1,S2,Validation,Easy,All,Regression,Planned
+CS-BRD-03,Interaction,Add members,P0,S1,Workflow,Medium,All,Regression,Planned
+CS-BRD-04,Interaction,Checkbox toggle,P1,S2,UI,Easy,All,Regression,Planned
+CS-BRD-05,Interaction,Member receives,P0,S1,Workflow,Hard,All,Regression,Planned
+CS-BRD-06,Interaction,One-way reply,P1,S2,Workflow,Hard,All,Regression,Planned
+CS-BRD-07,Interaction,Attachments,P1,S2,FileUpload,Medium,All,Regression,Planned
+CS-GRP-01,Interaction,New group,P0,S1,CRUD,Medium,All,Destructive,Planned
+CS-GRP-02,Interaction,Rename,P1,S2,CRUD,Medium,All,Regression,Planned
+CS-GRP-03,Interaction,Msg in group,P0,S1,Workflow,Hard,All,Regression,Planned
+CS-GRP-04,Interaction,Remove member,P0,S1,Workflow,Medium,All,Regression,Planned
+CS-GRP-05,Interaction,Leave self,P1,S2,Workflow,Medium,All,Regression,Planned
+CS-GRP-06,Interaction,Attachments + voice,P1,S2,FileUpload,Hard,All,Regression,Planned
+CS-GRP-07,Interaction,Member cap,P2,S3,Boundary,Medium,All,Regression,Planned
+CS-POL-01,Interaction,Add poll modal,P0,S1,UI,Easy,All,Smoke,Planned
+CS-POL-02,Interaction,Title req,P1,S2,Validation,Easy,All,Regression,Planned
+CS-POL-03,Interaction,2+ options req,P1,S2,Validation,Easy,All,Regression,Planned
+CS-POL-04,Interaction,Add/Remove option,P2,S3,UI,Easy,All,Regression,Planned
+CS-POL-05,Interaction,Single vs multi,P1,S2,Functional,Medium,All,Regression,Planned
+CS-POL-06,Interaction,Deadline req,P1,S2,Validation,Easy,All,Regression,Planned
+CS-POL-07,Interaction,Past deadline,P1,S2,Validation,Easy,All,Regression,Planned
+CS-POL-08,Interaction,Anonymous,P0,S1,Functional,Medium,All,Regression,Planned
+CS-POL-09,Interaction,Publish,P0,S1,Workflow,Medium,All,Destructive,Planned
+CS-POL-10,Interaction,Results toggle,P1,S2,UI,Easy,All,Regression,Planned
+CS-POL-11,Interaction,Auto-close,P0,S1,Workflow,Hard,All,Regression,Planned
+CS-POL-12,Interaction,XSS option,P0,S1,Security,Easy,All,Regression,Planned
+CS-POL-13,Interaction,Pagination,P2,S3,Pagination,Easy,All,Regression,Planned
+CS-POL-14,Interaction,Edit poll,P2,S3,Functional,Medium,All,Regression,Planned
+CS-POL-15,Interaction,Delete poll,P2,S3,CRUD,Medium,All,Regression,Planned
+CS-ANN-01,Interaction,Create modal,P0,S1,UI,Easy,A H,Smoke,Planned
+CS-ANN-02,Interaction,Required fields,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-ANN-03,Interaction,Cover upload,P1,S2,FileUpload,Medium,A H,Regression,Planned
+CS-ANN-04,Interaction,Specific employees,P1,S2,Filter,Easy,A H,Regression,Planned
+CS-ANN-05,Interaction,All audience,P0,S1,Workflow,Hard,A H,Regression,Planned
+CS-ANN-06,Interaction,Future schedule,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-ANN-07,Interaction,Schedule submit,P0,S1,Workflow,Medium,A H,Destructive,Planned
+CS-ANN-08,Interaction,Publish now,P0,S1,Workflow,Medium,A H,Destructive,Planned
+CS-ANN-09,Interaction,Past date,P2,S3,Validation,Easy,A H,Regression,Planned
+CS-ANN-10,Interaction,Attachments,P1,S2,FileUpload,Medium,A H,Regression,Planned
+CS-ANN-11,Interaction,XSS body,P0,S1,Security,Easy,A H,Regression,Planned
+CS-ANN-12,Interaction,Edit schedule/publish,P1,S2,Workflow,Medium,A H,Regression,Planned
+CS-ANN-13,Interaction,Audience notification,P0,S1,Notification,Medium,A H,Regression,Planned
+CS-CEL-01,Interaction,Create template,P1,S2,CRUD,Medium,A H,Destructive,Planned
+CS-CEL-02,Interaction,Type enum,P1,S2,UI,Easy,A H,Regression,Planned
+CS-CEL-03,Interaction,Variables resolve,P1,S2,Functional,Hard,A H,Regression,Planned
+CS-CEL-04,Interaction,Specific staff,P1,S2,Filter,Hard,A H,Regression,Planned
+CS-CEL-05,Interaction,Upcoming panel,P2,S3,UI,Easy,A H,Regression,Planned
+CS-CEL-06,Interaction,Edit/Delete,P2,S3,CRUD,Medium,A H,Regression,Planned
+CS-CEL-07,Interaction,XSS body,P0,S1,Security,Easy,A H,Regression,Planned
+CS-LMS-CRS-LST-01,LMS,Library,P0,S1,UI,Easy,All,Smoke,Planned
+CS-LMS-CRS-LST-02,LMS,Search,P1,S2,Search,Easy,All,Regression,Planned
+CS-LMS-CRS-LST-03,LMS,Status filter,P1,S2,Filter,Easy,All,Regression,Planned
+CS-LMS-CRS-LST-04,LMS,Open detail,P1,S2,UI,Easy,All,Regression,Planned
+CS-LMS-CRS-01,LMS,Title min 5,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-LMS-CRS-02,LMS,Categories multi,P1,S2,UI,Easy,A H,Regression,Planned
+CS-LMS-CRS-03,LMS,Languages multi,P1,S2,UI,Easy,A H,Regression,Planned
+CS-LMS-CRS-04,LMS,Description min,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-LMS-CRS-05,LMS,Cover upload,P1,S2,FileUpload,Medium,A H,Regression,Planned
+CS-LMS-CRS-06,LMS,Cover type,P2,S3,FileUpload,Medium,A H,Regression,Planned
+CS-LMS-CRS-07,LMS,Mandatory switch,P2,S3,UI,Easy,A H,Regression,Planned
+CS-LMS-CRS-08,LMS,Completion time,P2,S3,Validation,Easy,A H,Regression,Planned
+CS-LMS-CRS-09,LMS,Next gating,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-LMS-CRS-10,LMS,Qual score 0-100,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-LMS-CRS-11,LMS,Qual >100,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-LMS-CRS-12,LMS,Qual 0,P2,S3,Validation,Medium,A H,Regression,Planned
+CS-LMS-CRS-13,LMS,Add Lesson,P0,S1,UI,Easy,A H,Smoke,Planned
+CS-LMS-CRS-14,LMS,Material type enum,P0,S1,UI,Easy,A H,Regression,Planned
+CS-LMS-CRS-15,LMS,PDF lesson upload,P0,S1,FileUpload,Medium,A H,Destructive,Planned
+CS-LMS-CRS-16,LMS,Time limit,P2,S3,Validation,Easy,A H,Regression,Planned
+CS-LMS-CRS-17,LMS,Save lesson,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-LMS-CRS-18,LMS,Reorder,P2,S3,UI,Medium,A H,Regression,Planned
+CS-LMS-CRS-19,LMS,Delete lesson,P1,S2,CRUD,Medium,A H,Regression,Planned
+CS-LMS-CRS-20,LMS,Add question,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-LMS-CRS-21,LMS,Correct multi,P1,S2,UI,Medium,A H,Regression,Planned
+CS-LMS-CRS-22,LMS,No correct blocked,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-LMS-CRS-23,LMS,<2 options blocked,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-LMS-CRS-24,LMS,Marks >=1,P2,S3,Validation,Easy,A H,Regression,Planned
+CS-LMS-CRS-25,LMS,Review,P1,S2,UI,Easy,A H,Regression,Planned
+CS-LMS-CRS-26,LMS,Publish,P0,S1,Workflow,Medium,A H,Destructive,Planned
+CS-LMS-CRS-27,LMS,Unpublish,P1,S2,Workflow,Medium,A H,Regression,Planned
+CS-LMS-LRN-01,LMS,Assign Dept,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-LMS-LRN-02,LMS,Assign individual,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-LMS-LRN-03,LMS,Re-assign idempotent,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-LMS-LRN-04,LMS,Unassign,P1,S2,CRUD,Medium,A H,Regression,Planned
+CS-LMS-LRN-05,LMS,Learner sees own,P0,S1,Permission,Medium,E(own),Smoke,Planned
+CS-LMS-LRN-06,LMS,Progress,P1,S2,Workflow,Hard,E,Regression,Planned
+CS-LMS-LRN-07,LMS,Pass/fail,P0,S1,Workflow,Hard,E,Regression,Planned
+CS-LMS-LRN-08,LMS,Assign notif,P1,S2,Notification,Medium,A H,Regression,Planned
+CS-LMS-SES-01,LMS,Session modal,P0,S1,UI,Easy,A H M,Smoke,Planned
+CS-LMS-SES-02,LMS,Title req,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-LMS-SES-03,LMS,Future date,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-LMS-SES-04,LMS,Audience options,P1,S2,UI,Easy,A H M,Regression,Planned
+CS-LMS-SES-05,LMS,Meet link valid,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-LMS-SES-06,LMS,Schedule,P0,S1,Workflow,Medium,A H M,Destructive,Planned
+CS-LMS-SES-07,LMS,Edit session,P1,S2,CRUD,Medium,A H M,Regression,Planned
+CS-LMS-SES-08,LMS,Cancel session,P1,S2,Workflow,Medium,A H M,Regression,Planned
+CS-LMS-SES-09,LMS,Auto-archive,P2,S3,Functional,Hard,A H M,Regression,Planned
+CS-LMS-ASM-01,LMS,Assessment list,P2,S3,UI,Easy,A H,Regression,Pending discovery
+CS-LMS-ASM-02,LMS,Create assessment,P2,S3,CRUD,Medium,A H,Regression,Pending discovery
+CS-LMS-ASM-03,LMS,Auto-grade,P2,S3,Functional,Hard,A H,Regression,Pending discovery
+CS-LMS-ASM-04,LMS,Result export,P2,S3,FileExport,Medium,A H,Regression,Pending discovery
+CS-PRF-CYC-01,Performance,Cycle modal,P0,S1,UI,Easy,A H,Smoke,Planned
+CS-PRF-CYC-02,Performance,Name req,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-PRF-CYC-03,Performance,Type enum,P1,S2,UI,Easy,A H,Regression,Planned
+CS-PRF-CYC-04,Performance,4 deadlines req,P0,S1,Validation,Easy,A H,Regression,Planned
+CS-PRF-CYC-05,Performance,Monotonic deadlines,P0,S1,Validation,Medium,A H,Regression,Planned
+CS-PRF-CYC-06,Performance,Backdated,P2,S3,Validation,Medium,A H,Regression,Planned
+CS-PRF-CYC-07,Performance,Desc optional,P2,S3,UI,Easy,A H,Regression,Planned
+CS-PRF-CYC-08,Performance,Create,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-PRF-CYC-09,Performance,Active uniqueness,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-PRF-CYC-10,Performance,Edit mid-cycle,P1,S2,Workflow,Hard,A H,Regression,Planned
+CS-PRF-CYC-11,Performance,Close cycle,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-PRF-CYC-12,Performance,Manager can't create,P0,S1,Permission,Medium,M(no),Smoke,Planned
+CS-PRF-GOL-01,Performance,Assign modal,P0,S1,UI,Easy,A H M,Smoke,Planned
+CS-PRF-GOL-02,Performance,Employee combobox,P1,S2,UI,Easy,A H M,Regression,Planned
+CS-PRF-GOL-03,Performance,Cycle filter,P1,S2,UI,Medium,A H M,Regression,Planned
+CS-PRF-GOL-04,Performance,Title req,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-PRF-GOL-05,Performance,KRA/Metric/Target req,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-PRF-GOL-06,Performance,Date range,P1,S2,Validation,Easy,A H M,Regression,Planned
+CS-PRF-GOL-07,Performance,Date in cycle,P0,S1,Validation,Medium,A H M,Regression,Planned
+CS-PRF-GOL-08,Performance,Assign creates,P0,S1,CRUD,Medium,A H M,Destructive,Planned
+CS-PRF-GOL-09,Performance,Edit goal,P1,S2,CRUD,Medium,A H,Regression,Planned
+CS-PRF-GOL-10,Performance,Self review,P1,S2,Functional,Medium,E(own),Regression,Planned
+CS-PRF-GOL-11,Performance,Manager review,P0,S1,Workflow,Medium,M(team),Regression,Planned
+CS-PRF-GOL-12,Performance,HR review,P0,S1,Workflow,Medium,H,Regression,Planned
+CS-PRF-GOL-13,Performance,Self past deadline,P0,S1,Workflow,Hard,E,Regression,Planned
+CS-PRF-GOL-14,Performance,Mgr past deadline,P0,S1,Workflow,Hard,M,Regression,Planned
+CS-PRF-GOL-15,Performance,HR past deadline,P0,S1,Workflow,Hard,H,Regression,Planned
+CS-PRF-GOL-16,Performance,Self-assign blocked,P0,S1,Permission,Medium,E(no),Smoke,Planned
+CS-PRF-GOL-17,Performance,XSS goal,P0,S1,Security,Easy,A H,Regression,Planned
+CS-PRF-GOL-18,Performance,Status badges,P0,S1,Workflow,Medium,A H M E,Regression,Planned
+CS-AST-T-01,Asset,Type list,P1,S2,UI,Easy,A H,Smoke,Planned
+CS-AST-T-02,Asset,Add type,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-AST-T-03,Asset,Name unique,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-AST-T-04,Asset,Edit type,P1,S2,CRUD,Medium,A H,Regression,Planned
+CS-AST-T-05,Asset,Delete in use,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-AST-01,Asset,Modal,P0,S1,UI,Easy,A H,Smoke,Planned
+CS-AST-02,Asset,Image upload,P1,S2,FileUpload,Medium,A H,Regression,Planned
+CS-AST-03,Asset,Image type,P2,S3,FileUpload,Medium,A H,Regression,Planned
+CS-AST-04,Asset,Branch req,P0,S1,Validation,Easy,A H,Regression,Planned
+CS-AST-05,Asset,Serial req,P0,S1,Validation,Easy,A H,Regression,Planned
+CS-AST-06,Asset,Serial unique,P0,S1,DataIntegrity,Medium,A H,Regression,Planned
+CS-AST-07,Asset,Name req,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-AST-08,Asset,Type free vs cat,P1,S2,Validation,Medium,A H,Regression,Planned
+CS-AST-09,Asset,Cat enum,P1,S2,UI,Easy,A H,Regression,Planned
+CS-AST-10,Asset,Assign To,P0,S1,UI,Easy,A H,Regression,Planned
+CS-AST-11,Asset,Create,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-AST-12,Asset,Re-assign,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-AST-13,Asset,Unassign,P1,S2,Workflow,Medium,A H,Regression,Planned
+CS-AST-14,Asset,Mark lost,P1,S2,Workflow,Medium,A H,Regression,Planned
+CS-AST-15,Asset,Filters,P1,S2,Filter,Easy,A H,Regression,Planned
+CS-AST-16,Asset,Search,P1,S2,Search,Easy,A H,Regression,Planned
+CS-AST-17,Asset,Export,P2,S3,FileExport,Medium,A H,Regression,Planned
+CS-AST-18,Asset,Audit log,P2,S3,DataIntegrity,Manual,A H,Regression,Planned
+CS-AST-19,Asset,On staff profile,P1,S2,Functional,Medium,A H m E(self),Regression,Planned
+CS-AST-20,Asset,Staff view-only,P0,S1,Permission,Medium,E(view),Smoke,Planned
+CS-AST-21,Asset,XSS,P0,S1,Security,Easy,A H,Regression,Planned
+CS-AST-22,Asset,Notes max,P3,S4,Boundary,Easy,A H,Regression,Planned
+CS-GRV-CAT-01,Grievance,Add Category,P0,S1,UI,Easy,A H,Smoke,Planned
+CS-GRV-CAT-02,Grievance,Name req,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-GRV-CAT-03,Grievance,Create,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-GRV-CAT-04,Grievance,Switches,P1,S2,UI,Easy,A H,Regression,Planned
+CS-GRV-CAT-05,Grievance,Edit/Delete,P1,S2,CRUD,Medium,A H,Regression,Planned
+CS-GRV-CAT-06,Grievance,XSS,P0,S1,Security,Easy,A H,Regression,Planned
+CS-GRV-LST-01,Grievance,List,P1,S2,UI,Easy,A H,Smoke,Planned
+CS-GRV-LST-02,Grievance,Public URL,P0,S1,Functional,Easy,A H,Regression,Planned
+CS-GRV-LST-03,Grievance,Copy link,P1,S2,UI,Hard,A H,Regression,Planned
+CS-GRV-LST-04,Grievance,Public URL scoped,P0,S1,Security,Hard,A H,Regression,Planned
+CS-GRV-LST-05,Grievance,Public submission,P0,S1,Workflow,Medium,Public,Destructive,Planned
+CS-GRV-LST-06,Grievance,Anonymous,P0,S1,Workflow,Medium,Public,Regression,Planned
+CS-GRV-LST-07,Grievance,Filters,P1,S2,Filter,Easy,A H,Regression,Planned
+CS-GRV-LST-08,Grievance,Detail,P0,S1,UI,Medium,A H,Regression,Planned
+CS-GRV-LST-09,Grievance,Assign investigator,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-GRV-LST-10,Grievance,Resolve,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-GRV-LST-11,Grievance,Reopen,P1,S2,Workflow,Medium,A H,Regression,Planned
+CS-GRV-LST-12,Grievance,Comments,P1,S2,Workflow,Medium,A H,Regression,Planned
+CS-GRV-LST-13,Grievance,RBAC,P0,S1,Permission,Medium,A H M E,Smoke,Planned
+CS-GRV-ANL-01,Grievance,Analytics default,P1,S2,UI,Easy,A H,Smoke,Planned
+CS-GRV-ANL-02,Grievance,Date range,P1,S2,Filter,Easy,A H,Regression,Planned
+CS-GRV-ANL-03,Grievance,End<Start,P2,S3,Validation,Easy,A H,Regression,Planned
+CS-GRV-ANL-04,Grievance,Export,P2,S3,FileExport,Medium,A H,Regression,Planned
+CS-SET-UM-01,Settings,Add User modal,P0,S1,UI,Easy,A,Smoke,Planned
+CS-SET-UM-02,Settings,Required validation,P0,S1,Validation,Easy,A,Regression,Planned
+CS-SET-UM-03,Settings,Password complexity,P0,S1,Validation,Easy,A,Regression,Planned
+CS-SET-UM-04,Settings,Confirm pwd,P0,S1,Validation,Easy,A,Regression,Planned
+CS-SET-UM-05,Settings,Country code search,P2,S3,UI,Easy,A,Regression,Planned
+CS-SET-UM-06,Settings,Phone digits,P1,S2,Validation,Easy,A,Regression,Planned
+CS-SET-UM-07,Settings,Role enum,P0,S1,UI,Easy,A,Regression,Planned
+CS-SET-UM-08,Settings,Designation optional,P2,S3,Validation,Easy,A,Regression,Planned
+CS-SET-UM-09,Settings,Permission checkboxes,P0,S1,UI,Easy,A,Regression,Planned
+CS-SET-UM-10,Settings,Sub-modules,P0,S1,UI,Easy,A,Regression,Planned
+CS-SET-UM-11,Settings,Save user,P0,S1,CRUD,Medium,A,Destructive,Planned
+CS-SET-UM-12,Settings,Login enforces perms,P0,S1,Permission,Medium,A,Regression,Planned
+CS-SET-UM-13,Settings,Privilege escalation,P0,S1,Security,Medium,A H,Regression,Planned
+CS-SET-UM-14,Settings,Search,P1,S2,Search,Easy,A,Regression,Planned
+CS-SET-UM-15,Settings,Status filter,P1,S2,Filter,Easy,A,Regression,Planned
+CS-SET-UM-16,Settings,Role filter,P1,S2,Filter,Easy,A,Regression,Planned
+CS-SET-UM-17,Settings,Deactivate,P0,S1,Workflow,Medium,A,Destructive,Planned
+CS-SET-UM-18,Settings,Email unique scope,P1,S2,DataIntegrity,Medium,A,Regression,Planned
+CS-SET-UM-19,Settings,XSS name,P0,S1,Security,Easy,A,Regression,Planned
+CS-SET-BR-01,Settings,Branch modal,P0,S1,UI,Easy,A,Smoke,Planned
+CS-SET-BR-02,Settings,Required,P1,S2,Validation,Easy,A,Regression,Planned
+CS-SET-BR-03,Settings,Field formats,P1,S2,Validation,Easy,A,Regression,Planned
+CS-SET-BR-04,Settings,Logo upload,P1,S2,FileUpload,Medium,A,Regression,Planned
+CS-SET-BR-05,Settings,Create+code,P0,S1,CRUD,Medium,A,Destructive,Planned
+CS-SET-BR-06,Settings,Name unique,P1,S2,Validation,Medium,A,Regression,Planned
+CS-SET-BR-07,Settings,Edit,P1,S2,CRUD,Medium,A,Regression,Planned
+CS-SET-BR-08,Settings,Delete with staff,P1,S2,DataIntegrity,Medium,A,Regression,Planned
+CS-SET-BR-09,Settings,Filter reflection,P1,S2,Filter,Medium,A,Regression,Planned
+CS-SET-CP-01,Settings,Policy modal,P1,S2,UI,Easy,A,Regression,Planned
+CS-SET-CP-02,Settings,Required,P1,S2,Validation,Easy,A,Regression,Planned
+CS-SET-CP-03,Settings,Save/Cancel,P1,S2,CRUD,Medium,A,Regression,Planned
+CS-SET-CP-04,Settings,Portal visibility,P2,S3,Functional,Hard,A E,Regression,Planned
+CS-SET-OD-01,Settings,Add doc req,P0,S1,UI,Easy,A H,Smoke,Planned
+CS-SET-OD-02,Settings,Name req,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-SET-OD-03,Settings,Type enum,P1,S2,UI,Easy,A H,Regression,Planned
+CS-SET-OD-04,Settings,Create propagates,P0,S1,CRUD,Medium,A H,Destructive,Planned
+CS-SET-OD-05,Settings,Delete Y/N,P1,S2,CRUD,Medium,A H,Regression,Planned
+CS-SET-OD-06,Settings,Delete in-flight,P1,S2,DataIntegrity,Medium,A H,Regression,Planned
+CS-SET-CF-01,Settings,Add field,P0,S1,UI,Easy,A,Smoke,Planned
+CS-SET-CF-02,Settings,Label req,P1,S2,Validation,Easy,A,Regression,Planned
+CS-SET-CF-03,Settings,Code derive,P1,S2,Validation,Easy,A,Regression,Planned
+CS-SET-CF-04,Settings,Code unique,P1,S2,Validation,Medium,A,Regression,Planned
+CS-SET-CF-05,Settings,Code format,P1,S2,Validation,Easy,A,Regression,Planned
+CS-SET-CF-06,Settings,Add to wizard,P0,S1,Functional,Medium,A,Destructive,Planned
+CS-SET-CF-07,Settings,Edit,P1,S2,CRUD,Medium,A,Regression,Planned
+CS-SET-CF-08,Settings,Delete with data,P1,S2,DataIntegrity,Medium,A,Regression,Planned
+CS-SET-CF-09,Settings,Field type enum,P0,S1,UI,Medium,A,Regression,Planned
+CS-SET-DEPT-01,Settings,Add dept,P0,S1,UI,Easy,A,Smoke,Planned
+CS-SET-DEPT-02,Settings,Propagate,P0,S1,Functional,Medium,A,Destructive,Planned
+CS-SET-DEPT-03,Settings,Unique case-insensitive,P1,S2,Validation,Medium,A,Regression,Planned
+CS-SET-DEPT-04,Settings,Delete with staff,P1,S2,DataIntegrity,Medium,A,Regression,Planned
+CS-SET-ALR-01,Settings,Alerts edit,P0,S1,UI,Easy,A H,Smoke,Planned
+CS-SET-ALR-02,Settings,Multi-select picker,P1,S2,UI,Easy,A H,Regression,Planned
+CS-SET-ALR-03,Settings,Toggle save,P0,S1,Functional,Medium,A H,Regression,Planned
+CS-SET-ALR-04,Settings,Cancel,P1,S2,UI,Easy,A H,Regression,Planned
+CS-SET-ALR-05,Settings,Event list,P0,S1,UI,Medium,A H,Regression,Planned
+CS-SET-ALR-06,Settings,Save applies,P0,S1,Workflow,Hard,A H,Regression,Planned
+CS-SET-ALR-07,Settings,Empty recipients warn,P1,S2,Validation,Easy,A H,Regression,Planned
+CS-SET-API-01,Settings,API page,P3,S4,UI,Manual,A,Regression,Pending discovery
+CS-SET-API-02,Settings,Token CRUD,P2,S3,Functional,Medium,A,Regression,Pending discovery
+CS-SET-API-03,Settings,Token scoping,P0,S1,Security,Manual,A,Regression,Pending discovery
+CS-SET-API-04,Settings,Token rotation,P1,S2,Security,Manual,A,Regression,Pending discovery
+CS-INT-01,Integrations,Landing,P1,S2,UI,Easy,A H,Smoke,Planned
+CS-INT-02,Integrations,Config opens,P0,S1,Functional,Easy,A H,Regression,Planned
+CS-INT-03,Integrations,OAuth start,P0,S1,Workflow,Hard,A H,Regression,Planned
+CS-INT-04,Integrations,Connected status,P0,S1,Functional,Hard,A H,Regression,Planned
+CS-INT-05,Integrations,Reconnect,P0,S1,Workflow,Hard,A H,Regression,Planned
+CS-INT-06,Integrations,Disconnect,P0,S1,Workflow,Medium,A H,Regression,Planned
+CS-INT-07,Integrations,Event push,P0,S1,Integration,Manual,A H,Regression,Planned
+CS-INT-08,Integrations,Per-user vs org,P1,S2,Permission,Medium,A H M,Regression,Planned
+CS-INT-09,Integrations,Token encrypted,P0,S1,Security,Manual,A H,Regression,Planned
+CS-INT-10,Integrations,Network failure,P1,S2,ErrorHandling,Hard,A H,Regression,Planned
+CS-NOT-01,Notifications,Bell opens,P0,S1,UI,Easy,All,Smoke,Planned
+CS-NOT-02,Notifications,Empty state,P2,S3,UI,Easy,All,Regression,Planned
+CS-NOT-03,Notifications,Entry layout,P1,S2,UI,Easy,All,Regression,Planned
+CS-NOT-04,Notifications,Search title,P1,S2,Search,Easy,All,Regression,Planned
+CS-NOT-05,Notifications,No-match empty,P2,S3,Search,Easy,All,Regression,Planned
+CS-NOT-06,Notifications,Clear search,P2,S3,Search,Easy,All,Regression,Planned
+CS-NOT-07,Notifications,Unread filter,P1,S2,Filter,Easy,All,Regression,Planned
+CS-NOT-08,Notifications,Read filter,P1,S2,Filter,Easy,All,Regression,Planned
+CS-NOT-09,Notifications,All Status,P1,S2,Filter,Easy,All,Regression,Planned
+CS-NOT-10,Notifications,Deep-link,P0,S1,Functional,Medium,All,Regression,Planned
+CS-NOT-11,Notifications,Single mark read,P0,S1,Functional,Medium,All,Regression,Planned
+CS-NOT-12,Notifications,Mark all read,P0,S1,Workflow,Medium,All,Regression,Planned
+CS-NOT-13,Notifications,Pagination,P2,S3,Pagination,Easy,All,Regression,Planned
+CS-NOT-14,Notifications,Cross-session,P1,S2,Session,Easy,All,Regression,Planned
+CS-NOT-15,Notifications,Real-time push,P0,S1,RealTime,Hard,All,Regression,Planned
+CS-NOT-16,Notifications,Per-user isolation,P0,S1,Security,Medium,All,Smoke,Planned
+CS-NOT-17,Notifications,Source deleted,P1,S2,ErrorHandling,Hard,All,Regression,Planned
+CS-NOT-18,Notifications,XSS body,P0,S1,Security,Easy,All,Regression,Planned
+CS-NOT-19,Notifications,Bulk actions,P2,S3,UI,Easy,All,Regression,Pending discovery
+CS-NOT-20,Notifications,Preferences,P2,S3,UI,Easy,All,Regression,Pending discovery

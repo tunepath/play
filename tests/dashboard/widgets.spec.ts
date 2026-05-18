@@ -1,12 +1,12 @@
 import { test, expect } from '../../fixtures/auth.fixture';
-import { Routes, SidebarTopLevel } from '../../config/routes';
+import { Routes, SidebarTopLevel, PostLoginUrl } from '../../config/routes';
 import { attachFullPage } from '../../utils/attachments';
 
 test.describe('Admin Dashboard › widgets and layout', () => {
   test('TC-DASH-01: dashboard URL and core sidebar items render', async ({ adminPage }, testInfo) => {
     await adminPage.goto(Routes.adminDashboard);
     await adminPage.waitForLoadState('networkidle').catch(() => undefined);
-    await expect(adminPage).toHaveURL(/\/admin\/dashboard/);
+    await expect(adminPage).toHaveURL(PostLoginUrl);
 
     for (const { label } of SidebarTopLevel.direct) {
       await expect(

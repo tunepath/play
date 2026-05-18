@@ -43,3 +43,28 @@ export const fakeAnnouncement = () => ({
   title: `QA test announcement ${stamp()}`,
   body: `This announcement is created by an automated test run. Stamp ${stamp()}.`,
 });
+
+const DEGREES = ['B.Tech', 'B.E.', 'B.Sc', 'M.Tech', 'MBA', 'B.Com'];
+const INSTITUTIONS = [
+  'QA Test University',
+  'Automation Institute of Technology',
+  'Playwright College of Engineering',
+  'Test Data Polytechnic',
+];
+const STREAMS = ['Computer Science', 'Information Technology', 'Electronics', 'Management'];
+
+export const fakeEducation = () => ({
+  highestQualification: pick(DEGREES),
+  courseOrDegree: pick(STREAMS),
+  institution: pick(INSTITUTIONS),
+  university: pick(INSTITUTIONS),
+  // Ant DatePicker year-picker accepts the 4-digit year as text.
+  yearOfPassing: String(2015 + randomInt(0, 9)),
+  percentage: `${randomInt(60, 95)}`,
+});
+
+export const fakeExperience = () => ({
+  totalYears: String(randomInt(0, 8)),
+  addCourse: false,
+  addInternship: false,
+});

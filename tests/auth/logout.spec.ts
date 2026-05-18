@@ -1,5 +1,6 @@
 import { test, expect } from '../../fixtures/auth.fixture';
 import { env } from '../../config/env';
+import { PostLoginUrl } from '../../config/routes';
 
 test.describe('Authentication › Logout', () => {
   test('TC-AUTH-LOGOUT-01: user can log out and is sent back to public area', async ({
@@ -9,7 +10,7 @@ test.describe('Authentication › Logout', () => {
     await freshPage.getByPlaceholder(/email/i).fill(env.admin.username);
     await freshPage.getByPlaceholder(/password/i).fill(env.admin.password);
     await freshPage.getByRole('button', { name: /^login$/i }).click();
-    await freshPage.waitForURL(/\/admin\/dashboard/, { timeout: 30_000 });
+    await freshPage.waitForURL(PostLoginUrl, { timeout: 30_000 });
 
     await testInfo.attach('before-logout.png', {
       body: await freshPage.screenshot({ fullPage: true }),
@@ -43,6 +44,6 @@ test.describe('Authentication › Logout', () => {
       contentType: 'image/png',
     });
 
-    expect(freshPage.url()).not.toMatch(/\/admin\/dashboard/);
+    expect(freshPage.url()).not.toMatch(PostLoginUrl);
   });
 });

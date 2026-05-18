@@ -1,0 +1,23 @@
+[
+  {
+    "tag": "svg",
+    "classes": {},
+    "role": null,
+    "visible": true,
+    "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu w-5 h-5 sm:w-6 sm:h-6\"><line x1=\"4\" x2=\"20\" y1=\"12\" y2=\"12\"></line><line x1=\"4\" x2=\"20\" y1=\"6\" y2=\"6\"></line><line x1=\"4\" x2=\"20\" y1=\"18\" y2=\"18\"></line></svg>"
+  },
+  {
+    "tag": "DIV",
+    "classes": "ant-select-dropdown css-var-r0 ant-select-css-var ant-select-dropdown-placement-topLeft",
+    "role": null,
+    "visible": true,
+    "html": "<div class=\"ant-select-dropdown css-var-r0 ant-select-css-var ant-select-dropdown-placement-topLeft\" style=\"--arrow-x: 426px; --arrow-y: 266px; inset: auto auto 256px 214px; box-sizing: border-box; z-index: 170; width: 852px;\"><div><div role=\"listbox\" id=\"jobOpeningId_list\" style=\"height: 0px; width: 0px; overflow: hidden;\"><div role=\"option\" id=\"jobOpeningId_list_0\" aria-selected=\"false\">6a02c117aea51ff68bd501a4</div><div role=\"option\" id=\"jobOpeningId_list_1\" aria-selected=\"false\">6a02b6c6aea51ff68bd4c753</div></div><div class=\"rc-virtual-list\" style=\"position: relative;\"><div class=\"rc-virtual-list-holder\" style=\"max-height: 256px; overflow-y: hidden; overflow-anchor: none;\"><div style=\"height: 1088px; position: relative; overflow: hidden;\"><div class=\"rc-virtual-list-holder-inner\" style=\"display: flex; flex-direction: column; transform: translateY(0px); margin-left: 0px; position: absolute; left: 0px; right: 0px; top: 0px;\"><div class=\"ant-select-item ant-select-item-option ant-select-item-option-active\"><div class=\"ant-select-item-option-content\">Nothing - marketing</div><span class=\"ant-select-item-option-state\" unselectable=\"on\" aria-hidden=\"true\" style=\"user-select: none;\"></span></div><div class=\"ant-select-item ant-select-item-option\"><div class=\"ant-select-item-option-content\">sample 2 - frontend developer</div><span class=\"ant-select-item-option-state\" unselectable=\"on\" aria-hidden=\"true\" style=\"user-select: none;\"></span></div><div class=\"ant-select-item ant-sele"
+  },
+  {
+    "tag": "DIV",
+    "classes": "",
+    "role": "listbox",
+    "visible": true,
+    "html": "<div role=\"listbox\" id=\"jobOpeningId_list\" style=\"height: 0px; width: 0px; overflow: hidden;\"><div role=\"option\" id=\"jobOpeningId_list_0\" aria-selected=\"false\">6a02c117aea51ff68bd501a4</div><div role=\"option\" id=\"jobOpeningId_list_1\" aria-selected=\"false\">6a02b6c6aea51ff68bd4c753</div></div>"
+  }
+]

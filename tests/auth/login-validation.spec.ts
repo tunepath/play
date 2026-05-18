@@ -1,4 +1,5 @@
 import { test, expect } from '../../fixtures/auth.fixture';
+import { PostLoginUrl } from '../../config/routes';
 import {
   invalidEmails,
   invalidPasswords,
@@ -20,7 +21,7 @@ test.describe('Authentication › Login validation', () => {
       await freshPage.getByPlaceholder(/password/i).fill('Anything123!');
       await freshPage.getByRole('button', { name: /^login$/i }).click();
       await freshPage.waitForTimeout(1500);
-      await expect(freshPage).not.toHaveURL(/\/admin\/dashboard/);
+      await expect(freshPage).not.toHaveURL(PostLoginUrl);
     });
   }
 
@@ -33,7 +34,7 @@ test.describe('Authentication › Login validation', () => {
       await freshPage.getByPlaceholder(/password/i).fill(pwd);
       await freshPage.getByRole('button', { name: /^login$/i }).click();
       await freshPage.waitForTimeout(1500);
-      await expect(freshPage).not.toHaveURL(/\/admin\/dashboard/);
+      await expect(freshPage).not.toHaveURL(PostLoginUrl);
     });
   }
 
@@ -45,7 +46,7 @@ test.describe('Authentication › Login validation', () => {
     await freshPage.getByPlaceholder(/password/i).fill('Anything123!');
     await freshPage.getByRole('button', { name: /^login$/i }).click();
     await freshPage.waitForTimeout(2000);
-    await expect(freshPage).not.toHaveURL(/\/admin\/dashboard/);
+    await expect(freshPage).not.toHaveURL(PostLoginUrl);
   });
 
   test('TC-AUTH-VAL-LONG-02: 5000-char password is rejected without crash', async ({
@@ -56,7 +57,7 @@ test.describe('Authentication › Login validation', () => {
     await freshPage.getByPlaceholder(/password/i).fill(longText(5000));
     await freshPage.getByRole('button', { name: /^login$/i }).click();
     await freshPage.waitForTimeout(2500);
-    await expect(freshPage).not.toHaveURL(/\/admin\/dashboard/);
+    await expect(freshPage).not.toHaveURL(PostLoginUrl);
   });
 
   for (const [i, payload] of unicodePayloads.entries()) {
@@ -68,7 +69,7 @@ test.describe('Authentication › Login validation', () => {
       await freshPage.getByPlaceholder(/password/i).fill(payload);
       await freshPage.getByRole('button', { name: /^login$/i }).click();
       await freshPage.waitForTimeout(1500);
-      await expect(freshPage).not.toHaveURL(/\/admin\/dashboard/);
+      await expect(freshPage).not.toHaveURL(PostLoginUrl);
     });
   }
 });
